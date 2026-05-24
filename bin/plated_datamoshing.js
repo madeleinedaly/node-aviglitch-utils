@@ -1,9 +1,8 @@
-#!/usr/bin/env node
-'use strict';
-const AviGlitch = require('aviglitch');
-const path = require('path');
+#!/usr/bin/env bun
+import AviGlitch from 'aviglitch';
+import path from 'path';
 
-const [ input, output ] = process.argv.slice(2);
+const [input, output] = process.argv.slice(2);
 const a = AviGlitch.open(path.resolve(process.cwd(), input));
 
 let keys = [];
@@ -13,7 +12,7 @@ a.frames.each_with_index((f, i) => {
 
 keys.forEach(i => {
   let fa = a.frames.at(i);
-  let fb = a.frames.at(i+1);
+  let fb = a.frames.at(i + 1);
   fb.data = fa.data;
   a.frames.insert(i, fb);
 });
