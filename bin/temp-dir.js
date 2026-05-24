@@ -1,3 +1,3 @@
-#!/usr/bin/env node
-'use strict';
-console.log(require('temp-dir'));
+#!/usr/bin/env bun
+import os from 'os';
+console.log(os.tmpdir());
