@@ -1,48 +1,35 @@
 {
   "name": "aviglitch-utils",
-  "description": "A Node.js port of aviglitch-utils by ucnv.",
+  "description": "A JavaScript port of aviglitch-utils by ucnv.",
   "version": "0.1.4",
+  "type": "module",
   "author": "Madeleine Daly",
   "bin": {
+    "128itch": "./bin/128itch.js",
     "colorcrashing": "./bin/colorcrashing.js",
     "huffyuv": "./bin/huffyuv.js",
     "oilpainting": "./bin/oilpainting.js",
     "plated_datamoshing": "./bin/plated_datamoshing.js",
+    "slide": "./bin/slide.js",
     "snow": "./bin/snow.js",
     "squeeze": "./bin/squeeze.js"
   },
   "bugs": {
-    "url": "https://github.com/madeleinedaly/node-aviglitch-utils/issues"
-  },
-  "devDependencies": {
-    "np": "^2.18.3"
+    "url": "https://github.com/madeleinedaly/aviglitch-utils/issues"
   },
   "dependencies": {
-    "aviglitch": "^0.3.0",
-    "buffer-replace": "^1.0.0",
-    "lodash": "^4.17.4",
-    "meow": "^4.0.0",
-    "tempy": "^0.2.1"
+    "aviglitch": "^0.3.1",
+    "meow": "^14.0.0"
   },
   "engines": {
-    "node": ">=7.6.0"
+    "bun": ">=1.0.0"
   },
-  "keywords": [
-    "avi",
-    "datamosh",
-    "glitch",
-    "video"
-  ],
-  "files": [
-    "bin"
-  ],
-  "homepage": "https://github.com/madeleinedaly/node-aviglitch-utils",
+  "keywords": ["avi", "datamosh", "glitch", "video"],
+  "files": ["bin"],
+  "homepage": "https://github.com/madeleinedaly/aviglitch-utils",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git://github.com/madeleinedaly/node-aviglitch-utils.git"
-  },
-  "scripts": {
-    "release": "np --no-yarn"
+    "url": "git://github.com/madeleinedaly/aviglitch-utils.git"
   }
 }
